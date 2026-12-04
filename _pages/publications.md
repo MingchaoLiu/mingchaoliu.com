@@ -29,7 +29,7 @@ You can also find my articles on my [Google Scholar](https://scholar.google.com/
 
 **2027**
 <ol>
-<li value="4">Huang, W.<sup>*</sup>, Zhang, Q., Zhang, B., <strong>Liu, M.</strong><sup>*</sup> (2027). <a href="https://doi.org/10.1016/j.jmps.2026.106928">Bifurcation reorganization governs snap-through pathways in folded elastic ribbons.</a> <strong>J Mech. Phys. Solids</strong>, 220, 106928. <a href="https://arxiv.org/abs/2607.15706">Preprint</a></li>
+<li value="75">Huang, W.<sup>*</sup>, Zhang, Q., Zhang, B., <strong>Liu, M.</strong><sup>*</sup> (2027). <a href="https://doi.org/10.1016/j.jmps.2026.106928">Bifurcation reorganization governs snap-through pathways in folded elastic ribbons.</a> <strong>J Mech. Phys. Solids</strong>, 220, 106928. <a href="https://arxiv.org/abs/2607.15706">Preprint</a></li>
 <li value="74">Liu, J.<sup>†,*</sup>, Tang, A.<sup>†</sup>, <strong>Liu, M.</strong>, Wei, X., Yang, Q.<sup>*</sup> (2027). <a href="https://doi.org/10.1016/j.jmps.2026.106832">Eversion Buckling of Toroidal Shells: Mechanism, Bifurcation, and Applications in Energy Absorption.</a> J Mech. Phys. Solids, 218, 106832. </li>
 <li value="73">Li, J., <strong>Liu, M.</strong>, Liang, H., Wu, H.<sup>*</sup>, Huang, W.<sup>*</sup> (2027). <a href="https://doi.org/10.1016/j.cma.2026.119355">Inverse Discrete Elastic Rod: A numerical framework for inverse design of slender structures.</a> Comput. Methods Appl. Mech. Eng., 463, 119355. </li>
 </ol>
