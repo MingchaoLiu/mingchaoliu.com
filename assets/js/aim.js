@@ -16,7 +16,6 @@ document.documentElement.classList.add('js');
   function apply(){let n=0;const words=normal(search.value.trim()).split(/\s+/).filter(Boolean);groups.forEach(g=>{let visible=0;g.querySelectorAll('li[data-topics]').forEach(li=>{const hay=normal(li.textContent);const match=(!year.value||g.dataset.year===year.value)&&(!topic.value||li.dataset.topics.split(' ').includes(topic.value))&&words.every(w=>hay.includes(w));li.hidden=!match;if(match)visible++;});g.hidden=visible===0;n+=visible;});count.textContent=n+' of '+total+' records'+(n?'':'. Try a different search or clear the filters.');}
   search.addEventListener('input',apply);year.addEventListener('change',apply);topic.addEventListener('change',apply);
   document.querySelector('#paper-reset').addEventListener('click',()=>{search.value='';year.value='';topic.value='';apply();search.focus();});
-  if (navigator.clipboard && navigator.clipboard.writeText){groups.forEach(g=>g.querySelectorAll('li[data-topics]').forEach(li=>{const citation=li.textContent.trim().replace(/\s+/g,' ');const b=document.createElement('button');b.type='button';b.className='citation-copy';b.textContent='Copy citation';b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(citation);b.textContent='Copied';setTimeout(()=>b.textContent='Copy citation',1500);}catch{b.textContent='Copy unavailable';}});li.appendChild(b);}));}
   filters.hidden=false;apply();
 })();
 

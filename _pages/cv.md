@@ -26,8 +26,12 @@ Work experience
   * University of Oxford
   * Host Supervisor: Prof. Dominic Vella
 
+* Sept. 2018 – Oct. 2018: Postdoctoral Research Assistant
+  * University of Cambridge
+
 Education
 --------
+* Fellow of the Higher Education Academy (FHEA, Advance HE, 2026)
 * PhD in Engineering (Sept. 2013 – July 2018)
   * Major: Mechanics
   * Department of Engineering Mechanics, Tsinghua University
@@ -43,6 +47,8 @@ Education
 
 Awards
 --------
+* 2026 **Falling Walls Science Breakthrough of the Year** shortlist (Engineering & Technology)
+* 2025–2026 Included in the global top 2% scientists citation-based database
 * 2025 **Best Referee Award** of Journal of the Mechanics and Physics of Solids
 
 * 2025 **Founders' Awards - The Florence Price Award for Outstanding Early-Career Academic** by the University of Birmingham
@@ -62,6 +68,7 @@ Awards
 
 Grants and Independent Fellowships
 --------
+* University of Birmingham Education Enhancement Fund (2026) – Guided Discovery Learning in Structural Mechanics
 * University of Birmingham–MIT Lucas Fellowship (2026)
 * UK Metamaterials Network Small Grant (2026), PI
 * UK Metamaterials Network Pump Access Fund (2026), PI

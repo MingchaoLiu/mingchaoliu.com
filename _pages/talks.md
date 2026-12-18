@@ -7,15 +7,22 @@ author_profile: false
 
 Invited Seminars
 --------
-1. 2026/12 &nbsp; Harvard University, SEAS – The Mechanics of Shape-Morphing
-1. 2026/12 &nbsp; Princeton University, Civil and Environmental Engineering
-1. 2026/12 &nbsp; Drexel University
-1. 2026/11 &nbsp; Northeastern University
-1. 2026/10 &nbsp; Georgia Institute of Technology
-1. 2026/10 &nbsp; MIT Mechanical Engineering – Fold, Morph, and Jump
+1. 2026/12/11 &nbsp; Harvard University, SEAS – [The Mechanics of Shape-Morphing: From Nature’s Folds to Engineered Forms](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms)
+1. 2026/12/02 &nbsp; Princeton University, Civil and Environmental Engineering
+1. 2026/12/01 &nbsp; Drexel University
+1. 2026/11/19 &nbsp; Northeastern University
+1. 2026/10/29 &nbsp; Georgia Institute of Technology, Aerospace Engineering – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu)
+1. 2026/10/20 &nbsp; MIT Mechanical Engineering, MMEC Seminar – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://calendar.mit.edu/event/mmec-seminar-with-mingchao-liu-fold-morph-jump-nonlinear-mechanics-bridging-nature-engineering)
+1. 2026/06 &nbsp; Nanyang Technological University, Singapore
+1. 2026/03/31 &nbsp; EPFL, MechE Colloquium – [Fold, Snap, and Jump: Nature-Inspired Nonlinear Mechanics for Adaptive Matter](https://memento.epfl.ch/event/meche-colloquium-fold-snap-and-jump-nature-inspire/)
+1. 2025/09 &nbsp; Xi’an Jiaotong University
+1. 2025/09 &nbsp; Wuhan University
+1. 2025/09 &nbsp; Huazhong University of Science and Technology
+1. 2025/09 &nbsp; Tongji University
 1.  2025/03 &nbsp; University of Warwick, Mathematics Institute (Invited by Prof. Tom Montenegro-Johnson)
-1.  2025/02 &nbsp; [UK Metamaterials Network Colloquia Series.](https://cassyni.com/events/BDapvk34FyguGAwBwRbgWZ) (Orginazed by: [UK Metamaterials Network](https://metamaterials.network/colloquia-series-2024-25/))
+1.  2025/02 &nbsp; [UK Metamaterials Network Colloquia Series.](https://cassyni.com/events/BDapvk34FyguGAwBwRbgWZ) (Organised by: [UK Metamaterials Network](https://metamaterials.network/colloquia-series-2024-25/))
 1.  2025/01 &nbsp; University of Science and Technology of China, Department of Modern Mechanics (Invited by Prof. Liu Wang)
+1. 2024/12 &nbsp; University of Manchester
 1.  2024/10 &nbsp; Swansea University, Zienkiewicz Institute for Modelling, Data and AI (Invited by Dr. Mokarram Hossain)
 1.	2024/07 &nbsp; [EML Webinar (Young Researchers Forum)](https://www.youtube.com/watch?v=aZe6Ly7fpWw) (Discussion Leader: Prof. Dominic Vella)
 1.	2024/05 &nbsp; Birmingham International Scholars Forum, University of Birmingham
@@ -41,6 +48,12 @@ Invited Seminars
 
 Conference Presentations
 --------
+1. 2026/10 &nbsp; SES Annual Technical Meeting, Purdue University, USA (Invited speaker; co-organiser of [Instabilities for Functionality in Slender Structures and Architected Systems](https://www.linkedin.com/posts/mingchao-liu-55997a8b_instability-functionality-mechanics-activity-7449758488488116225-pfgq)).
+1. 2026/03 &nbsp; Shape-Morphing Metamaterials: From Natural Principles to Functional Structures, 1st Metamaterials Manufacturing Conference, Birmingham, UK (Invited speaker).
+1. 2026/01 &nbsp; Lessons from Drying Leaves: How Strain Mismatch Drives Folding, [Mechano-X Workshop 2026](https://www.mechano-x-workshop.com/), Bali, Indonesia (Invited speaker).
+1. 2025/05 &nbsp; [ICCES 2025](https://www.iccesconf.org/), Changsha, China (Invited speaker; Outstanding Young Researcher Award).
+1. 2025/04 &nbsp; Mechanics-Aided Machine Learning for the Design of Snap-Actuated Jumping Robots, [IUTAM Symposium on Data Driven Mechanics](http://www.iutam-ddm2025.com/), Cambridge, UK (Invited speaker).
+1. 2025/03 &nbsp; Adaptive Folding Matter: From Natural Morphogenesis to Tunable Meta-Ribbons, [EUROMECH Colloquium 647](https://647.euromech.org/home/), Glasgow, UK (Invited speaker).
 1.	2024/08 &nbsp; Liu M. Integration of Kinks and Creases Enables Tunable Folding in Meta-ribbons, [ICTAM 2024](https://www.ictam2024.org/), Daegu, Republic of Korea. (Oral Presentation & Young Scientist Support Grant)
 1.	2024/08 &nbsp; Liu M. Strain-Rate Dependent Behavior in Jammed Granular Media, [SES 2024](https://www.2024ses.com/), Hangzhou, China. (Oral Presentation, Symposia Organizer & Section Chair)
 1.	2024/08 &nbsp; Liu M. Tensile Buckling of a Stretched Sheet, ICCES 2024, Singapore. (Invited Speaker, Symposia Organizer & Section Chair)
@@ -61,3 +74,8 @@ Conference Presentations
 1.	2016/08 &nbsp; Liu M., Gan Y. Wu J., Chen C. Surface effect on the adsorption-induced deformation of ordered porous material. ICTAM 2016, Montréal, Canada. (Poster presentation)
 1.	2015/04 &nbsp; Liu M., Flores-Johnson E., Shen L., Chen C., Gan Y., Numerical simulations of wrinkling by patterned defects in metal thin films. ICCM 2015, Auckland, New Zealand. (Oral presentation)
 1.	2014/12 &nbsp; Liu M. & Chen C. Fracture of saturated porous media: A two-dimensional model analysis. APCFS/SIF-2014, Sydney, Australia. (Oral presentation)
+
+Public Engagement
+--------
+* 2026: Pint of Science Festival – public talk on shape-morphing structures and robotics.
+* 2026: Robotic Leaves – [public exhibition at the Royal Botanic Garden Edinburgh](https://www.birmingham.ac.uk/news/2026/from-plant-leaves-to-soft-robots-birmingham-research-featured-at-royal-botanic-garden-edinburgh).
