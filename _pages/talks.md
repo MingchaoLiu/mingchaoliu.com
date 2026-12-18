@@ -7,14 +7,14 @@ author_profile: false
 
 Invited Seminars
 --------
-1. 2026/12/11 &nbsp; Harvard University, SEAS – [The Mechanics of Shape-Morphing: From Nature’s Folds to Engineered Forms](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms)
-1. 2026/12/02 &nbsp; Princeton University, Civil and Environmental Engineering
-1. 2026/12/01 &nbsp; Drexel University
-1. 2026/11/19 &nbsp; Northeastern University
-1. 2026/10/29 &nbsp; Georgia Institute of Technology, Aerospace Engineering – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu)
-1. 2026/10/20 &nbsp; MIT Mechanical Engineering, MMEC Seminar – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://calendar.mit.edu/event/mmec-seminar-with-mingchao-liu-fold-morph-jump-nonlinear-mechanics-bridging-nature-engineering)
+1. 2026/12 &nbsp; Harvard University, SEAS – [The Mechanics of Shape-Morphing: From Nature’s Folds to Engineered Forms](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms)
+1. 2026/12 &nbsp; Princeton University, Civil and Environmental Engineering
+1. 2026/12 &nbsp; Drexel University
+1. 2026/11 &nbsp; Northeastern University
+1. 2026/10 &nbsp; Georgia Institute of Technology, Aerospace Engineering – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu)
+1. 2026/10 &nbsp; MIT Mechanical Engineering, MMEC Seminar – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://calendar.mit.edu/event/mmec-seminar-with-mingchao-liu-fold-morph-jump-nonlinear-mechanics-bridging-nature-engineering)
 1. 2026/06 &nbsp; Nanyang Technological University, Singapore
-1. 2026/03/31 &nbsp; EPFL, MechE Colloquium – [Fold, Snap, and Jump: Nature-Inspired Nonlinear Mechanics for Adaptive Matter](https://memento.epfl.ch/event/meche-colloquium-fold-snap-and-jump-nature-inspire/)
+1. 2026/03 &nbsp; EPFL, MechE Colloquium – [Fold, Snap, and Jump: Nature-Inspired Nonlinear Mechanics for Adaptive Matter](https://memento.epfl.ch/event/meche-colloquium-fold-snap-and-jump-nature-inspire/)
 1. 2025/09 &nbsp; Xi’an Jiaotong University
 1. 2025/09 &nbsp; Wuhan University
 1. 2025/09 &nbsp; Huazhong University of Science and Technology
@@ -77,5 +77,5 @@ Conference Presentations
 
 Public Engagement
 --------
-* 2026: Pint of Science Festival – public talk on shape-morphing structures and robotics.
-* 2026: Robotic Leaves – [public exhibition at the Royal Botanic Garden Edinburgh](https://www.birmingham.ac.uk/news/2026/from-plant-leaves-to-soft-robots-birmingham-research-featured-at-royal-botanic-garden-edinburgh).
+* 2026/05: Pint of Science Festival – public talk on shape-morphing structures and robotics.
+* 2026/10: Robotic Leaves – [public exhibition at the Royal Botanic Garden Edinburgh](https://www.birmingham.ac.uk/news/2026/from-plant-leaves-to-soft-robots-birmingham-research-featured-at-royal-botanic-garden-edinburgh).

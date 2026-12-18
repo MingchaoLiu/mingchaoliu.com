@@ -13,18 +13,18 @@ Work experience
 --------
 * Oct. 2026 – present: Visiting Scientist
   * Massachusetts Institute of Technology (University of Birmingham–MIT Lucas Fellowship)
-  * Host: Prof. Carlos M. Portela
+  * Host: Prof. [Carlos M. Portela](https://portela.mit.edu/people/)
 
 * Sept. 2023 - now: Assistant Professor
   * University of Birmingham
 
 * Feb. 2022 - Aug. 2023: Presidential Postdoctoral Fellow
   * Nanyang Technological University
-  * Host Mentor: Prof. K. Jimmy Hsia
+  * Host Mentor: Prof. [K. Jimmy Hsia](https://kjhsia.labid.cn/)
 
 * Dec. 2018 - Feb. 2022: Research Fellow
   * University of Oxford
-  * Host Supervisor: Prof. Dominic Vella
+  * Host Supervisor: Prof. [Dominic Vella](https://people.maths.ox.ac.uk/vella/)
 
 * Sept. 2018 – Oct. 2018: Postdoctoral Research Assistant
   * University of Cambridge
@@ -34,11 +34,11 @@ Education
 * PhD in Engineering (Sept. 2013 – July 2018)
   * Major: Mechanics
   * Department of Engineering Mechanics, Tsinghua University
-  * Supervisor: Prof. Changqing Chen
+  * Supervisor: Prof. [Changqing Chen](https://www.hy.tsinghua.edu.cn/hyen/info/1162/1189.htm)
 
 * Visiting PhD Student (Jan. – July 2015) and Endeavour Research Fellow (June – Dec. 2017)
   * School of Civil Engineering, The University of Sydney
-  * Supervisor: Prof. Yixiang Gan
+  * Supervisor: Prof. [Yixiang Gan](https://drgan.net/)
 
 * Bachelor of Engineering (Sept. 2009 – July 2013)
   * Major: Engineering Mechanics
