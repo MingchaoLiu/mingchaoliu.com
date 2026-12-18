@@ -19,3 +19,17 @@ document.documentElement.classList.add('js');
   if (navigator.clipboard && navigator.clipboard.writeText){groups.forEach(g=>g.querySelectorAll('li[data-topics]').forEach(li=>{const citation=li.textContent.trim().replace(/\s+/g,' ');const b=document.createElement('button');b.type='button';b.className='citation-copy';b.textContent='Copy citation';b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(citation);b.textContent='Copied';setTimeout(()=>b.textContent='Copy citation',1500);}catch{b.textContent='Copy unavailable';}});li.appendChild(b);}));}
   filters.hidden=false;apply();
 })();
+
+// A manually controlled research showcase; no auto-rotation or distracting motion.
+(() => {
+  const gallery=document.querySelector('.exhibition');
+  if(!gallery)return;
+  const controls=gallery.querySelector('.exhibition-controls');
+  const buttons=[...gallery.querySelectorAll('[data-show-slide]')];
+  const slides=[...gallery.querySelectorAll('[data-slide]')];
+  function show(index){slides.forEach(s=>s.hidden=Number(s.dataset.slide)!==index);buttons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.showSlide)===index)));}
+  buttons.forEach((b,i)=>{b.addEventListener('click',()=>show(i));b.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?buttons.length-1:(i+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;show(next);buttons[next].focus();});});
+  controls.hidden=false;show(0);
+})();
+
+(() => {function openCover(){if(location.hash.endsWith('cover-gallery')){const d=document.getElementById('cover-gallery');if(d)d.open=true;}}window.addEventListener('hashchange',openCover);openCover();})();
