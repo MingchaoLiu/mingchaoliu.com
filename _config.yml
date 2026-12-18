@@ -7,13 +7,13 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Mingchao Liu's Website"
+title                    : "AIM Lab | Mingchao Liu"
 title_separator          : "-"
 name                     : &name "Mingchao Liu"
-description              : &description "personal description"
+description              : &description "Adaptive & Intelligent Matter Lab at the University of Birmingham. Nonlinear mechanics, shape-morphing structures, metamaterials and soft robotics."
 url                      : https://mingchaoliu.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "/" # the subpath of your site, e.g. "/blog"
-repository               : "MingchaoLiu/mingchaoliu.github.io"
+baseurl                  : "" # the subpath of your site, e.g. "/blog"
+repository               : "MingchaoLiu/mingchaoliu.com"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -257,7 +257,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: United Kindom/Birmingham # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/London # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

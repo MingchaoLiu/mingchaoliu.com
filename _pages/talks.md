@@ -1,12 +1,18 @@
 ---
-layout: archive
+layout: aim
 title: "Talks and presentations"
 permalink: /talks/
-author_profile: true
+author_profile: false
 ---
 
 Invited Seminars
 --------
+1. 2026/12 &nbsp; Harvard University, SEAS – The Mechanics of Shape-Morphing
+1. 2026/12 &nbsp; Princeton University, Civil and Environmental Engineering
+1. 2026/12 &nbsp; Drexel University
+1. 2026/11 &nbsp; Northeastern University
+1. 2026/10 &nbsp; Georgia Institute of Technology
+1. 2026/10 &nbsp; MIT Mechanical Engineering – Fold, Morph, and Jump
 1.  2025/03 &nbsp; University of Warwick, Mathematics Institute (Invited by Prof. Tom Montenegro-Johnson)
 1.  2025/02 &nbsp; [UK Metamaterials Network Colloquia Series.](https://cassyni.com/events/BDapvk34FyguGAwBwRbgWZ) (Orginazed by: [UK Metamaterials Network](https://metamaterials.network/colloquia-series-2024-25/))
 1.  2025/01 &nbsp; University of Science and Technology of China, Department of Modern Mechanics (Invited by Prof. Liu Wang)

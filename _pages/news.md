@@ -1,10 +1,18 @@
 ---
-layout: archive
+layout: aim
 title: "News"
 permalink: /news/
-author_profile: true
-
+author_profile: false
 ---
+
+* 2026/12: Mingchao Liu delivered the invited seminar “The Mechanics of Shape-Morphing” at Harvard SEAS.
+* 2026/12: [Bifurcation reorganization governs snap-through pathways in folded elastic ribbons](https://doi.org/10.1016/j.jmps.2026.106928), *Journal of the Mechanics and Physics of Solids*.
+* 2026/11: [Learning to Program Dimple-Encoded Strips for Morphing Architectures](https://doi.org/10.1002/adma.75796) accepted in *Advanced Materials*.
+* 2026/10: Mingchao Liu began a Visiting Scientist appointment at MIT Mechanical Engineering.
+* 2026/09: Yaxuan Wen has joined the group as an MSc student. Welcome!
+* 2026/08: Qun Zhang's first-author paper, 'Dimple-Encoded Reprogrammable Origami.', has been published in [*Adv. Sci.*](https://doi.org/10.1002/advs.76901) Congratulations!
+* 2026/07: [*Dr. Liu*](https://www.birmingham.ac.uk/schools/engineering/mechanical-engineering/people/profile.aspx?ReferenceId=205089&Name=dr-mingchao-liu) has been shortlisted for the [Falling Walls Science Breakthrough of the Year 2026](https://falling-walls.com/breakthrough-shortlist-2026) in the Engineering & Technology category.
+* 2026/05: Our paper, 'A pseudo-dynamic paradigm for reprogramming domain-wall-lattices in architected solids.', has been published in [*Nat. Commu.*](https://doi.org/10.1038/s41467-026-73096-y)
 * 2026/04: Our paper, 'Programmable symmetry-breaking in folded elastic ribbons via tunable pitchfork bifurcations.', has been published in [*JMPS*](https://doi.org/10.1016/j.jmps.2026.106654).
 * 2026/03: [*Dr. Liu*](https://www.birmingham.ac.uk/schools/engineering/mechanical-engineering/people/profile.aspx?ReferenceId=205089&Name=dr-mingchao-liu) attended the [1st Metamaterials Manufacturing Conference](https://www.mechano-x-workshop.com/) at Birmingham as an invited speaker and presented "Shape-Morphing Metamaterials: From Natural Principles to Functional Structures".
 * 2026/01: [*Dr. Liu*](https://www.birmingham.ac.uk/schools/engineering/mechanical-engineering/people/profile.aspx?ReferenceId=205089&Name=dr-mingchao-liu) attended the [Mechano-X Workshop 2026](https://www.mechano-x-workshop.com/) at Tsinghua Southeast Asia Center, Bali, Indonesia as an invited speaker and presented "Lessons from Drying Leaves: How Strain Mismatch Drives Folding".
@@ -59,4 +67,4 @@ author_profile: true
 * 2023/01: Dr. Liu has been appointed as the [*Extreme Mechanics Letters - Early Career Advisory Board (EML-ECAB)*](https://imechanica.org/node/26465) member. Congratulations!
 * 2022/11: Our paper, 'Snap-induced morphing: From a single bistable shell to the origin of shape bifurcation in interacting shells', has been published in [*JMPS*](https://doi.org/10.1016/j.jmps.2022.105116).
 * 2022/09: Our paper, 'Modular multistable metamaterials with reprogrammable mechanical properties', has been published in [*Eng Struct*](https://doi.org/10.1016/j.engstruct.2022.114976). 
-* 2022/08: Our paper, 'Shape-morphing structures based on perforated kirigami', has been published in [*EML*](https://doi.org/10.1016/j.eml.2022.101857). 
+* 2022/08: Our paper, 'Shape-morphing structures based on perforated kirigami', has been published in [*EML*](https://doi.org/10.1016/j.eml.2022.101857).

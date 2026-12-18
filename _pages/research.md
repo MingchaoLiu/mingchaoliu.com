@@ -1,20 +1,11 @@
 ---
-layout: archive
-title: "Research Summary"
+layout: aim
+title: "Research"
 permalink: /research/
-author_profile: true
+author_profile: false
+description: "From fundamental nonlinear mechanics to programmable shape transformation and robotic intelligence."
 ---
 
-Our research primarily concentrates on the mechanics of slender structures and their applications in robotic metamaterials endowed with innovative functionalities.
-
-## Nonlinear Mechanics of Slender Structures
-
-<img src="/figures/Research_1_Nonlinear_Mechanics_of_slender_structures.png" alt="Slender Structures" width="60%">
-
-## Shape-morphing Metamaterials
-
-<img src="/figures/Research_2_Shape_morphing_metamaterials.png" alt="Morphing Metamaterials" width="60%">
-
-## Mechanics and AI-driven Robotic Design and Control
-
-<img src="/figures/Research_3_Mechanics_and_AI_driven_robotic_design_and_control.png" alt="Soft Robotics" width="60%">
+<div markdown="0">
+<p class="lead">We study the mechanics of flexible and slender structures, then use the resulting physical principles to design adaptive, functional materials and robotic systems.</p><div class="research-detail"><section id="instabilities" class="research-feature"><div><h2>Nonlinear Mechanics &amp; Instabilities</h2><p class="research-question">How do geometry, loading and dynamics determine the pathways of mechanical instabilities?</p><p>We develop reduced-order theories, numerical models and experiments to understand buckling, snap-through and bifurcations in rods, ribbons and shells. Our goal is to predict when a structure changes state, which state it selects and how loading history affects the transition.</p><p class="topics">Snap-through · Dynamic bifurcations · Multistability</p><h3>Selected work</h3><ul class="link-list"><li><a href="https://doi.org/10.1016/j.jmps.2026.106928">Bifurcation reorganization in folded ribbons ↗</a></li><li><a href="https://doi.org/10.1016/j.jmps.2021.104386">Delayed bifurcation in elastic snap-through ↗</a></li></ul></div><figure><img src="/assets/images/aim/research1.webp" alt="Research summary: Nonlinear Mechanics and Instabilities" loading="lazy"></figure></section><section id="morphing" class="research-feature"><div><h2>Shape-Morphing &amp; Programmable Matter</h2><p class="research-question">How can geometry and mechanical interactions encode shape transformation and function?</p><p>Inspired by shape adaptation in nature, we investigate strain mismatch, folding, origami and interacting multistable elements. We use these mechanisms to program reconfigurable architectures and translate distributed deformation into useful functions.</p><p class="topics">Morphing structures · Bioinspired mechanics · Metamaterials</p><h3>Selected work</h3><ul class="link-list"><li><a href="https://doi.org/10.1002/adma.75796">Dimple-encoded morphing architectures ↗</a></li><li><a href="https://doi.org/10.1073/pnas.2423439122">Localized tension-induced giant folding ↗</a></li></ul></div><figure><img src="/assets/images/aim/research2.webp" alt="Examples of axisymmetric shape morphing using tapered elastica" loading="lazy"><figcaption><a href="/figures/Research_2_Shape_morphing_metamaterials.png">Full research overview ↗</a></figcaption></figure></section><section id="robotics" class="research-feature"><div><h2>Mechanics-Informed Design &amp; Robotic Intelligence</h2><p class="research-question">How can mechanics and computation enable adaptive robotic systems?</p><p>We combine discrete differential geometry, nonlinear simulation, inverse design and machine learning to bridge fundamental mechanics and soft robotic function. We aim to embed physical responsiveness into structures while improving the efficiency and accuracy of design and control.</p><p class="topics">Inverse design · Soft robotics · Physical intelligence</p><h3>Selected work</h3><ul class="link-list"><li><a href="https://doi.org/10.1016/j.jmps.2025.106488">Inverse elastica ↗</a></li><li><a href="https://doi.org/10.1016/j.jmps.2025.106198">Magnetic soft continuum robots ↗</a></li></ul></div><figure><img src="/assets/images/aim/research3.webp" alt="Research summary: Mechanics-Informed Design and Robotic Intelligence" loading="lazy"></figure></section></div><section class="section-end"><h2>How we work</h2><div class="method-grid"><div><h3>Theory</h3><p>Nonlinear elasticity, asymptotic analysis and bifurcation theory.</p></div><div><h3>Computation</h3><p>Discrete differential geometry, finite element analysis and inverse design.</p></div><div><h3>Experiments</h3><p>Physical prototypes and quantitative validation of mechanical mechanisms.</p></div></div><a class="text-link" href="/publications/">Explore our publications →</a></section>
+</div>

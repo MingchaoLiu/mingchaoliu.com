@@ -1,35 +1,16 @@
 ---
-layout: archive
-title: "Our Team"
+layout: aim
+title: "People"
 permalink: /team/
-author_profile: true
-
+author_profile: false
 ---
 
-Current Members
---------
-* Qun Zhang, PhD Student (09/2023 - )
-* Ruicheng Wang, PhD student (01/2027 - )
-* Yaxuan Wen, MSc student (09/2026 - )
-* Arya Hajiyavand, Co-supervised PhD Student (09/2024 - )
-* Reuben Blakeway, Co-supervised PhD Student (01/2025 - )
-* Aida Fadakarsarkandi, Co-supervised PhD Student (01/2025 - )
-
-Alumni
---------
-* Dixuan Hu, Visiting PhD student from Tongji University (11/2025 - 11/2026)
-* Xinlu Deng, Visiting PhD student from Shanghai Jiaotong University (03/2025 - 03/2026)
-* Nan Li, Visiting PhD student from Xi'an Jiaotong University (11/2023 - 10/2024)
-* Zehui Peng, MSc student (06/2024 - 09/2024)
-* Weining Mao, Research Associate (07/2022 - 06/2023, taken the position at NTU), Currently PhD student at NTU.
-
-
-Collaborators
---------
-* Prof. [Changqing Chen](https://www.hy.tsinghua.edu.cn/hyen/info/1162/1189.htm), Tsinghua University, China
-* Prof. [Dominic Vella](https://people.maths.ox.ac.uk/vella/index.html), University of Oxford, UK
-* Prof. [Yixiang Gan](https://drgan.org/), The University of Sydney, Australia
-* Prof. [K. Jimmy Hsia](https://dr.ntu.edu.sg/cris/rp/rp00575), Nanyang Technological University, Singapore
-* Prof. [Yifan Wang](https://www.yifanwangntu.com/), Nanyang Technological University, Singapore
-* Prof. [Yunlan Zhang](https://sites.utexas.edu/utmaslab/), The University of Texas at Austin, USA
-* Dr. [Weicheng Huang](https://weicheng-huang-mechanics.github.io/website/), Newcastle University, UK
+<div markdown="0">
+<section class="pi-feature"><img src="/images/profile.png" alt="Dr Mingchao Liu"><div><p class="eyebrow">Principal investigator</p><h2>Dr Mingchao Liu <span lang="zh">刘明超</span></h2><p class="role">Assistant Professor · University of Birmingham</p><p>Mingchao leads AIM Lab, focusing on the nonlinear mechanics of slender structures, shape-morphing metamaterials, and mechanics-informed robotic design. He received his PhD from Tsinghua University and held fellowships at the University of Oxford and Nanyang Technological University before joining Birmingham.</p><p><a href="/cv/">Academic CV →</a> · <a href="mailto:m.liu.2@bham.ac.uk">Email</a></p></div></section><h2>Current researchers</h2><div class="people-grid"><article class="person"><h3>Qun Zhang</h3><p>PhD researcher</p><small>Since Sep 2023</small></article><article class="person"><h3>Yaxuan Wen</h3><p>MSc researcher</p><small>Since Sep 2026</small></article><article class="person"><h3>Arya Hajiyavand</h3><p>Co-supervised PhD researcher</p><small>Since Sep 2024</small></article><article class="person"><h3>Reuben Blakeway</h3><p>Co-supervised PhD researcher</p><small>Since Jan 2025</small></article><article class="person"><h3>Aida Fadakarsarkandi</h3><p>Co-supervised PhD researcher</p><small>Since Jan 2025</small></article><article class="person"><h3>Ruicheng Wang</h3><p>Incoming PhD researcher</p><small>Expected Jan 2027</small></article></div><h2>Alumni and former visitors</h2><div class="people-grid"><article class="person"><h3>Dixuan Hu</h3><p>Visiting PhD researcher · Tongji University</p><small>Nov 2025 – Nov 2026</small></article><article class="person"><h3>Xinlu Deng</h3><p>Visiting PhD researcher · Shanghai Jiao Tong University</p><small>Mar 2025 – Mar 2026</small></article><article class="person"><h3>Nan Li</h3><p>Visiting PhD researcher · Xi’an Jiaotong University</p><small>Nov 2023 – Oct 2024</small></article><article class="person"><h3>Zehui Peng</h3><p>MSc researcher</p><small>Jun – Sep 2024</small></article><article class="person"><h3>Weining Mao</h3><p>Research associate; subsequently PhD student at NTU</p><small>Jul 2022 – Jun 2023</small></article></div><h2>Collaborators</h2><ul class="link-list"><li>Prof. <a href="https://www.hy.tsinghua.edu.cn/hyen/info/1162/1189.htm">Changqing Chen</a>, Tsinghua University, China</li>
+<li>Prof. <a href="https://people.maths.ox.ac.uk/vella/index.html">Dominic Vella</a>, University of Oxford, UK</li>
+<li>Prof. <a href="https://drgan.org/">Yixiang Gan</a>, The University of Sydney, Australia</li>
+<li>Prof. <a href="https://dr.ntu.edu.sg/cris/rp/rp00575">K. Jimmy Hsia</a>, Nanyang Technological University, Singapore</li>
+<li>Prof. <a href="https://www.yifanwangntu.com/">Yifan Wang</a>, Nanyang Technological University, Singapore</li>
+<li>Prof. <a href="https://sites.utexas.edu/utmaslab/">Yunlan Zhang</a>, The University of Texas at Austin, USA</li>
+<li>Dr. <a href="https://weicheng-huang-mechanics.github.io/website/">Weicheng Huang</a>, Newcastle University, UK</li></ul><p class="section-end"><a class="button primary" href="/contact/">Join or collaborate with AIM Lab</a></p>
+</div>
