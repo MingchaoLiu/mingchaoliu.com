@@ -31,7 +31,6 @@ Work experience
 
 Education
 --------
-* Fellow of the Higher Education Academy (FHEA, Advance HE, 2026)
 * PhD in Engineering (Sept. 2013 – July 2018)
   * Major: Mechanics
   * Department of Engineering Mechanics, Tsinghua University
@@ -48,7 +47,6 @@ Education
 Awards
 --------
 * 2026 **Falling Walls Science Breakthrough of the Year** shortlist (Engineering & Technology)
-* 2025–2026 Included in the global top 2% scientists citation-based database
 * 2025 **Best Referee Award** of Journal of the Mechanics and Physics of Solids
 
 * 2025 **Founders' Awards - The Florence Price Award for Outstanding Early-Career Academic** by the University of Birmingham
@@ -73,11 +71,11 @@ Grants and Independent Fellowships
 * UK Metamaterials Network Small Grant (2026), PI
 * UK Metamaterials Network Pump Access Fund (2026), PI
 * University of Birmingham Sustainability Project Fund (2026), Co-I
-* Presidential Postdoctoral Fellowship, Nanyang Technological University (2021), S$400K
+* Presidential Postdoctoral Fellowship, Nanyang Technological University (2021)
 
-* Newton International Fellowship, The Royal Society (2018), £106K
+* Newton International Fellowship, The Royal Society (2018)
 
-* Endeavour Research Fellowship, Australian Department of Education (2017), A$25K
+* Endeavour Research Fellowship, Australian Department of Education (2017)
 
 Selected Publications
 --------
@@ -94,10 +92,8 @@ Selected Publications
   
 Service and leadership
 --------
-* Associate Editor: *APL Engineering Physics*
 * Editor: [*Acta Mechanica Sinica*](https://link.springer.com/journal/10409/editorial-board)
 * Early Career Advisory Board (EML-ECAB), Special Editor for Social Media Engagement: [*Extreme Mechanics Letters*](https://www.sciencedirect.com/journal/extreme-mechanics-letters)
-* Youth Editorial Board: [*Soft Science*](https://softscijournal.com/)
 
 * Referee for peer-reviewed journals: Proc. Natl. Acad. Sci.; Phys. Rev. Lett.; Nat. Sustain.; Sci. Adv.; J Mech. Phys. Solids; Extre. Mech. Lett.; Int. J Solids Struct.; Proc. R. Soc. A; Euro J Mech. A Solids; Mech. Mater.; Phys. Rev. B; Phys. Rev. E; Phys. Rev. Appl.; Matter; Newton; Cell Rep. Phys. Sci.; EcoMat; Adv. Mater.; Adv. Sci.; Adv. Intell. Syst.; Thin Wall. Struct.; AIAA J.; Phys. Fluids; Virtual Phys. Prototyp.; Int. J Mech. Mater. Design; ACS Appl. Nano Mater; Soft Sci.
 
