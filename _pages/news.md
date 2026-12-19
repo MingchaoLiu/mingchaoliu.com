@@ -10,7 +10,7 @@ author_profile: false
 
 * 2026/12: Mingchao Liu gave an invited [colloquium at Harvard SEAS](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms), on the mechanics of shape-morphing.
 * 2026/12: Research visit and invited seminar at Princeton University, Civil and Environmental Engineering.
-* 2026/12: Invited seminar at Drexel University.
+* 2026/12: Guest lecture at Drexel University.
 * 2026/12: [Bifurcation reorganization governs snap-through pathways in folded elastic ribbons](https://doi.org/10.1016/j.jmps.2026.106928), *Journal of the Mechanics and Physics of Solids*.
 * 2026/11: [Learning to Program Dimple-Encoded Strips for Morphing Architectures](https://doi.org/10.1002/adma.75796) accepted in *Advanced Materials*.
 * 2026/11: Research seminar at Northeastern University.

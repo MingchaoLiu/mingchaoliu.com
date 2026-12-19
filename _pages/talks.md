@@ -9,7 +9,6 @@ Invited Seminars
 --------
 1. 2026/12 &nbsp; Harvard University, SEAS – [The Mechanics of Shape-Morphing: From Nature’s Folds to Engineered Forms](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms)
 1. 2026/12 &nbsp; Princeton University, Civil and Environmental Engineering
-1. 2026/12 &nbsp; Drexel University
 1. 2026/11 &nbsp; Northeastern University
 1. 2026/10 &nbsp; Georgia Institute of Technology, Aerospace Engineering – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu)
 1. 2026/10 &nbsp; MIT Mechanical Engineering, MMEC Seminar – [Fold, Morph, and Jump: Nonlinear Mechanics Bridging Nature and Engineering](https://calendar.mit.edu/event/mmec-seminar-with-mingchao-liu-fold-morph-jump-nonlinear-mechanics-bridging-nature-engineering)
@@ -26,7 +25,6 @@ Invited Seminars
 1.  2024/10 &nbsp; Swansea University, Zienkiewicz Institute for Modelling, Data and AI (Invited by Dr. Mokarram Hossain)
 1.	2024/07 &nbsp; [EML Webinar (Young Researchers Forum)](https://www.youtube.com/watch?v=aZe6Ly7fpWw) (Discussion Leader: Prof. Dominic Vella)
 1.	2024/05 &nbsp; Birmingham International Scholars Forum, University of Birmingham
-1.	2024/04 &nbsp; University of Michigan, Robotics Department (Invited by Prof. Xiaonan Huang)
 1.	2024/03 &nbsp; King’s College London, Department of Engineering (Invited by Dr. Juan Li)
 1.  2023/12 &nbsp; National University of Singapore, Department of Mechanical Engineering (Invited by Prof. Wei Zhai)
 1.  2023/05 &nbsp; Southwest Jiaotong University, School of Mechanics and Engineering (Invited by Prof. Kaijuan Chen)
@@ -44,6 +42,12 @@ Invited Seminars
 1.	2018/04 &nbsp; Shandong University, Department of Engineering Mechanics (Invited by Prof. Binglei Wang)
 1.	2017/11 &nbsp; Fudan University, Department of Aeronautics and Astronautics (Invited by Prof. Fan Xu)
 1.	2017/09 &nbsp; The University of Sydney, School of Civil Engineering (Invited by Prof. Yixiang Gan)
+
+
+Guest Lectures
+--------
+1. 2026/12 &nbsp; Drexel University
+1. 2024/04 &nbsp; University of Michigan, Robotics Department (Invited by Prof. Xiaonan Huang)
 
 
 Conference Presentations
