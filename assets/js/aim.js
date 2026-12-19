@@ -1,4 +1,15 @@
 document.documentElement.classList.add('js');
+// Open off-site resources separately; keep internal navigation in the same tab.
+document.querySelectorAll('a[href]').forEach(a=>{
+  const href=a.getAttribute('href');
+  if(!/^https?:/i.test(href) && !href.startsWith('//'))return;
+  try {
+    const url=new URL(href,location.href);
+    if(url.origin!==location.origin && !['mingchaoliu.com','www.mingchaoliu.com'].includes(url.hostname)){
+      a.target='_blank';a.rel=[...new Set((a.rel+' noopener noreferrer').trim().split(/\s+/))].join(' ');
+    }
+  } catch {}
+});
 (() => {
   const toggle = document.querySelector('.menu-toggle'), nav = document.getElementById('primary-nav');
   if (toggle && nav) {
@@ -52,6 +63,17 @@ document.documentElement.classList.add('js');
     track.addEventListener('keydown',e=>{if(e.target!==track)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(active+(e.key==='ArrowRight'?1:-1));}});
     drag(track);controls.hidden=false;prev.hidden=false;next.hidden=false;update();
   }
+  document.querySelectorAll('.research-carousel').forEach(gallery=>{
+    const track=gallery.querySelector('.research-track'),slides=[...track.children];
+    const prev=gallery.querySelector('.research-prev'),next=gallery.querySelector('.research-next'),position=gallery.querySelector('.research-position');
+    let active=0;
+    function update(){if(!track.clientWidth)return;active=Math.min(slides.length-1,Math.max(0,Math.round(track.scrollLeft/track.clientWidth)));const label=(active+1)+' / '+slides.length;if(position.textContent!==label)position.textContent=label;}
+    function show(i){i=(i+slides.length)%slides.length;track.scrollTo({left:slides[i].offsetLeft-slides[0].offsetLeft,behavior:motion});}
+    prev.addEventListener('click',()=>show(active-1));next.addEventListener('click',()=>show(active+1));
+    track.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
+    track.addEventListener('keydown',e=>{if(e.target!==track)return;if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();show(e.key==='Home'?0:e.key==='End'?slides.length-1:active+(e.key==='ArrowRight'?1:-1));}});
+    drag(track);gallery.querySelector('.research-carousel-controls').hidden=false;update();
+  });
   const covers=document.querySelector('.cover-carousel');
   if(covers){
     const track=covers.querySelector('.cover-shelf'),prev=covers.querySelector('.cover-prev'),next=covers.querySelector('.cover-next');
