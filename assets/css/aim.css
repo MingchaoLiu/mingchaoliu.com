@@ -212,3 +212,6 @@ body.aim-site{font-size:16px;line-height:1.65}
 .hero-gallery .gallery-arrow{top:auto;bottom:4px;transform:none;width:34px;height:30px;font-size:27px}
 .hero-gallery .gallery-prev{left:auto;right:43px}
 .hero-gallery .gallery-next{right:0}
+
+/* Compact nested lists: keep the detail block close to its parent item. */
+.page-body li > ul,.page-body li > ol{margin-block:.18rem .35rem}.page-body li > p:has(+ ul),.page-body li > p:has(+ ol){margin-block-end:.18rem}
