@@ -218,3 +218,6 @@ body.aim-site{font-size:16px;line-height:1.65}
 
 /* Standalone cover artwork, with consistent display height and no cropping. */
 .cover-shelf figure{margin:0;background:#fff}.cover-shelf figure>a{display:block}.cover-shelf figure>a>img{width:100%;aspect-ratio:0.735;object-fit:contain;background:#fff;height:auto}.publication-covers{margin:28px 0 34px;scroll-margin-top:16px}.publication-covers h2{margin-bottom:14px}
+
+/* Compact, expandable cover gallery on Publications only. */
+.publication-covers{margin:22px 0 28px}.publication-covers summary{font-size:15px}.publication-covers[open] summary{margin-bottom:14px}.publication-covers .cover-shelf{gap:16px;padding-bottom:12px}.publication-covers .cover-shelf figure{flex:0 0 clamp(128px,15vw,166px)}.publication-covers .cover-shelf figure>a>img{margin:0;max-height:none}.publication-covers .cover-navigation button{width:38px;height:34px;font-size:19px}.publication-covers .cover-shelf figure{box-shadow:0 3px 9px #18334d10}

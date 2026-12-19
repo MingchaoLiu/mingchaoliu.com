@@ -12,7 +12,7 @@ Invited Seminars and Guest Lectures
 1. 2026/12 &nbsp; Drexel University, Department of Mechanical Engineering and Mechanics (Guest lecture; invited by Yue Zheng)
 1. 2026/11 &nbsp; Northeastern University, Department of Mechanical and Industrial Engineering (Invited by Ruobing Bai)
 1. 2026/10 &nbsp; MIT, Department of Mechanical Engineering, MMEC Seminar (Invited by Andrew Akerson and Carlos Portela) – [Seminar announcement](https://calendar.mit.edu/event/mmec-seminar-with-mingchao-liu-fold-morph-jump-nonlinear-mechanics-bridging-nature-engineering)
-1. 2026/10 &nbsp; Georgia Institute of Technology, School of Aerospace Engineering – [Seminar announcement](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu)
+1. 2026/10 &nbsp; Georgia Institute of Technology, School of Aerospace Engineering (Invited by Christos E. Athanasiou) – [Seminar announcement](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu)
 1. 2026/06 &nbsp; Nanyang Technological University, Singapore (Guest lecture; invited by Cyrus Mostajeran)
 1. 2026/03 &nbsp; EPFL, MechE Colloquium (Invited by Pedro M. Reis) – [Seminar announcement](https://memento.epfl.ch/event/meche-colloquium-fold-snap-and-jump-nature-inspire/)
 1. 2025/09 &nbsp; Xi’an Jiaotong University, School of Mechanical Engineering (Invited by Yu Sun) – [Seminar announcement](https://mec.xjtu.edu.cn/info/1004/10859.htm)
@@ -47,8 +47,13 @@ Invited Seminars and Guest Lectures
 Conference Presentations
 --------
 1. 2026/10 &nbsp; SES Annual Technical Meeting, Purdue University, USA (Invited speaker; co-organiser of [Instabilities for Functionality in Slender Structures and Architected Systems](https://www.linkedin.com/posts/mingchao-liu-55997a8b_instability-functionality-mechanics-activity-7449758488488116225-pfgq)).
+1. 2026/06 &nbsp; [Metamaterials UK Conference & Forum 2026](https://metamaterials.network/metamaterials-uk-conference-forum-2026/), Gloucestershire, UK (Poster presentation).
 1. 2026/03 &nbsp; 1st Metamaterials Manufacturing Conference, Birmingham, UK (Invited speaker).
 1. 2026/01 &nbsp; [Mechano-X Workshop 2026](https://www.mechano-x-workshop.com/), Bali, Indonesia (Invited speaker).
+1. 2025/12 &nbsp; 2nd Sino-UK Symposium on Advanced Structural Materials, Nanjing, China (Invited speaker).
+1. 2025/07 &nbsp; [Continuum Mechanics in Biology](https://www.lms.ac.uk/sites/default/files/inline-files/NLMS_515.v6.nocrop.pdf#page=45), University of Birmingham, UK (Invited speaker).
+1. 2025/06 &nbsp; [Fourth International Nonlinear Dynamics Conference (NODYCON 2025)](https://nodycon.app.earendelplatform.com/), Stevens Institute of Technology, Hoboken, USA (Invited speaker).
+1. 2025/06 &nbsp; [Functionality Through Nonlinearity (FTN 2025)](https://www.non-linearity.com/conference/ftn2025), King’s College London, UK (Invited speaker).
 1. 2025/05 &nbsp; [ICCES 2025](https://www.iccesconf.org/), Changsha, China (Invited speaker; Outstanding Young Researcher Award).
 1. 2025/04 &nbsp; [IUTAM Symposium on Data Driven Mechanics](http://www.iutam-ddm2025.com/), Cambridge, UK (Invited speaker).
 1. 2025/03 &nbsp; [EUROMECH Colloquium 647](https://647.euromech.org/home/), Glasgow, UK (Invited speaker).

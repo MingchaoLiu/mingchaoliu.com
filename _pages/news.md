@@ -14,17 +14,17 @@ author_profile: false
 * 2026/12: Research visit and invited seminar at Princeton University, Department of Civil and Environmental Engineering, hosted by Yifan Rao and Glaucio Paulino.
 * 2026/12: Guest lecture at Drexel University, Department of Mechanical Engineering and Mechanics, invited by Yue Zheng.
 * 2026/12: Our paper, 'Bifurcation reorganization governs snap-through pathways in folded elastic ribbons', has been accepted for publication in [*Journal of the Mechanics and Physics of Solids*](https://doi.org/10.1016/j.jmps.2026.106928).
-* 2026/11: Our paper, 'Learning to Program Dimple-Encoded Strips for Morphing Architectures', has been published online in [*Advanced Materials*](https://doi.org/10.1002/adma.75796). Congratulations to first author Qun Zhang!
+* 2026/11: Qun Zhang's first-author paper, 'Learning to Program Dimple-Encoded Strips for Morphing Architectures', has been published online in [*Advanced Materials*](https://doi.org/10.1002/adma.75796). Congratulations to Qun!
 * 2026/11: Research seminar at Northeastern University, Department of Mechanical and Industrial Engineering, invited by Ruobing Bai.
 * 2026/11: Birmingham research on plant-inspired folding featured in the **Robotic Leaves** exhibition at the Royal Botanic Garden Edinburgh, installed in October. [University news](https://www.birmingham.ac.uk/news/2026/from-plant-leaves-to-soft-robots-birmingham-research-featured-at-royal-botanic-garden-edinburgh).
-* 2026/10: Our paper, 'Heterogeneity-programmed wrinkle transitions enable mechanical metrology', has been published online in [*Extreme Mechanics Letters*](https://doi.org/10.1016/j.eml.2026.102537). It is featured on the journal cover of the December 2026 issue. Congratulations to first author Xinlu Deng!
+* 2026/10: Xinlu Deng's first-author paper, 'Heterogeneity-programmed wrinkle transitions enable mechanical metrology', has been published online in [*Extreme Mechanics Letters*](https://doi.org/10.1016/j.eml.2026.102537). It is featured on the journal cover of the December 2026 issue. Congratulations to Xinlu!
 * 2026/10: Our paper, 'Roadmap on mechanical metamaterials', has been published in [*Smart Materials and Structures*](https://doi.org/10.1088/1361-665X/ae9c0d). Mingchao Liu co-authored the contribution on flexible and shape-morphing metamaterials.
-* 2026/10: Invited [seminar at Georgia Tech](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu).
+* 2026/10: Invited [seminar at Georgia Tech](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu), hosted by Christos E. Athanasiou.
 * 2026/10: Invited [MMEC seminar at MIT](https://calendar.mit.edu/event/mmec-seminar-with-mingchao-liu-fold-morph-jump-nonlinear-mechanics-bridging-nature-engineering), hosted by Andrew Akerson and Carlos Portela.
 * 2026/10: Co-organised the minisymposium on instabilities for functionality in slender structures and architected systems at the SES Annual Technical Meeting at Purdue University. [Minisymposium announcement](https://www.linkedin.com/posts/mingchao-liu-55997a8b_instability-functionality-mechanics-activity-7449758488488116225-pfgq).
 * 2026/10: Mingchao Liu began a Visiting Scientist appointment at MIT Mechanical Engineering, supported by the University of Birmingham–MIT Lucas Fellowship.
 * 2026/09: Yaxuan Wen has joined the group as an MSc student. Welcome!
-* 2026/08: Our paper, 'Dimple-Encoded Reprogrammable Origami', has been published in [*Advanced Science*](https://doi.org/10.1002/advs.76901). Congratulations to first author Qun Zhang!
+* 2026/08: Qun Zhang's first-author paper, 'Dimple-Encoded Reprogrammable Origami', has been published in [*Advanced Science*](https://doi.org/10.1002/advs.76901). Congratulations to Qun!
 * 2026/07: [*Dr. Liu*](https://www.birmingham.ac.uk/schools/engineering/mechanical-engineering/people/profile.aspx?ReferenceId=205089&Name=dr-mingchao-liu) has been shortlisted for the [Falling Walls Science Breakthrough of the Year 2026](https://falling-walls.com/breakthrough-shortlist-2026) in the Engineering & Technology category.
 * 2026/07: Represented the UK Metamaterials Network at [The Advanced Materials Show](https://www.thenec.co.uk/events/the-advanced-materials-show/) in Birmingham, engaging with the materials research and industrial communities.
 * 2026/06: Co-organised the [M³ Symposium on Mechanics, Materials, and Mechanobiology](https://www.m3symposium.com/), held in Singapore in celebration of the 70th birthdays of Eduard Arzt and K. Jimmy Hsia.
@@ -32,11 +32,11 @@ author_profile: false
 * 2026/05: Our paper, 'A pseudo-dynamic paradigm for reprogramming domain-wall-lattices in architected solids', has been published in [*Nature Communications*](https://doi.org/10.1038/s41467-026-73096-y).
 * 2026/05: Public engagement talk at the Pint of Science Festival on shape-morphing structures and robotics.
 * 2026/04: Our paper, 'Programmable symmetry-breaking in folded elastic ribbons via tunable pitchfork bifurcations', has been published in [*Journal of the Mechanics and Physics of Solids*](https://doi.org/10.1016/j.jmps.2026.106654).
+* 2026/04: AIM Lab secured UK Metamaterials Network Pump Access Fund support for its research.
 * 2026/03: Invited [MechE Colloquium at EPFL](https://memento.epfl.ch/event/meche-colloquium-fold-snap-and-jump-nature-inspire/) on nature-inspired nonlinear mechanics for adaptive matter (invited by Pedro M. Reis).
 * 2026/03: [*Dr. Liu*](https://www.birmingham.ac.uk/schools/engineering/mechanical-engineering/people/profile.aspx?ReferenceId=205089&Name=dr-mingchao-liu) attended the [1st Metamaterials Manufacturing Conference](https://www.mechano-x-workshop.com/) at Birmingham as an invited speaker and presented "Shape-Morphing Metamaterials: From Natural Principles to Functional Structures".
 * 2026/02: Our research on rate-dependent granular metamaterials featured in [University of Birmingham news](https://www.birmingham.ac.uk/news/2026/rise-of-the-rice-robots-creating-active-smart-materials) and international media.
 * 2026/01: [*Dr. Liu*](https://www.birmingham.ac.uk/schools/engineering/mechanical-engineering/people/profile.aspx?ReferenceId=205089&Name=dr-mingchao-liu) attended the [Mechano-X Workshop 2026](https://www.mechano-x-workshop.com/) at Tsinghua Southeast Asia Center, Bali, Indonesia as an invited speaker and presented "Lessons from Drying Leaves: How Strain Mismatch Drives Folding".
-* 2026: AIM Lab secured UK Metamaterials Network Pump Access Fund support for its research.
 
 ## 2025
 
@@ -78,7 +78,7 @@ author_profile: false
 * 2024/03: Xinlu Deng from Shanghai Jiaotong University has joined the group as a visiting PhD student. Welcome!
 * 2024/02: Our paper, 'Bio-inspired facile strategy for programmable osmosis-driven shape-morphing elastomer composite structures', has been published in [*Materials Horizons*](https://pubs.rsc.org/en/content/articlelanding/2024/mh/d3mh01731a).
 * 2024/02: Our paper, 'Tunable mechanics of architectured composites from particle assemblies.' has been published in [*Extreme Mechanics Letters*](https://doi.org/10.1016/j.eml.2024.102121) and featured as the [**Front Cover**](https://www.sciencedirect.com/science/article/pii/S235243162400021X).
-* 2024/02: [*Dr. Liu*](https://www.birmingham.ac.uk/schools/engineering/mechanical-engineering/people/profile.aspx?ReferenceId=205089&Name=dr-mingchao-liu) has been featured on the [*News*](https://www.birmingham.ac.uk/news/2024/birmingham-academic-honoured-with-extreme-mechanics-letters-young-investigator-award) of the University of Birmingham.
+* 2024/02: Dr. Liu's Extreme Mechanics Letters Young Investigator Award has been featured in the [University of Birmingham's news](https://www.birmingham.ac.uk/news/2024/birmingham-academic-honoured-with-extreme-mechanics-letters-young-investigator-award).
 
 ## 2023
 
