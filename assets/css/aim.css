@@ -215,3 +215,6 @@ body.aim-site{font-size:16px;line-height:1.65}
 
 /* Compact nested lists: keep the detail block close to its parent item. */
 .page-body li > ul,.page-body li > ol{margin-block:.18rem .35rem}.page-body li > p:has(+ ul),.page-body li > p:has(+ ol){margin-block-end:.18rem}
+
+/* Standalone cover artwork, with consistent display height and no cropping. */
+.cover-shelf figure{margin:0;background:#fff}.cover-shelf figure>a{display:block}.cover-shelf figure>a>img{width:100%;aspect-ratio:0.735;object-fit:contain;background:#fff;height:auto}.publication-covers{margin:28px 0 34px;scroll-margin-top:16px}.publication-covers h2{margin-bottom:14px}

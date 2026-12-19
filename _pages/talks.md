@@ -7,13 +7,15 @@ author_profile: false
 
 Invited Seminars and Guest Lectures
 --------
-1. 2026/12 &nbsp; Harvard University, SEAS – [Seminar announcement](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms)
+1. 2026/12 &nbsp; Harvard University, SEAS (Invited by Katia Bertoldi) – [Seminar announcement](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms)
 1. 2026/12 &nbsp; Princeton University, Department of Civil and Environmental Engineering (Invited by Yifan Rao and Glaucio Paulino)
 1. 2026/12 &nbsp; Drexel University, Department of Mechanical Engineering and Mechanics (Guest lecture; invited by Yue Zheng)
 1. 2026/11 &nbsp; Northeastern University, Department of Mechanical and Industrial Engineering (Invited by Ruobing Bai)
 1. 2026/10 &nbsp; MIT, Department of Mechanical Engineering, MMEC Seminar (Invited by Andrew Akerson and Carlos Portela) – [Seminar announcement](https://calendar.mit.edu/event/mmec-seminar-with-mingchao-liu-fold-morph-jump-nonlinear-mechanics-bridging-nature-engineering)
-1. 2026/06 &nbsp; Nanyang Technological University, Singapore
-1. 2026/03 &nbsp; EPFL, MechE Colloquium – [Seminar announcement](https://memento.epfl.ch/event/meche-colloquium-fold-snap-and-jump-nature-inspire/)
+1. 2026/10 &nbsp; Georgia Institute of Technology, School of Aerospace Engineering – [Seminar announcement](https://ae.gatech.edu/event/2026/10/29/ae-seminar-mingchao-liu)
+1. 2026/06 &nbsp; Nanyang Technological University, Singapore (Guest lecture; invited by Cyrus Mostajeran)
+1. 2026/03 &nbsp; EPFL, MechE Colloquium (Invited by Pedro M. Reis) – [Seminar announcement](https://memento.epfl.ch/event/meche-colloquium-fold-snap-and-jump-nature-inspire/)
+1. 2025/09 &nbsp; Xi’an Jiaotong University, School of Mechanical Engineering (Invited by Yu Sun) – [Seminar announcement](https://mec.xjtu.edu.cn/info/1004/10859.htm)
 1. 2025/09 &nbsp; Wuhan University, School of Civil Engineering and Architecture (Invited by Yanan Yuan)
 1.  2025/03 &nbsp; University of Warwick, Mathematics Institute (Invited by Prof. Tom Montenegro-Johnson)
 1.  2025/02 &nbsp; UK Metamaterials Network Colloquia Series – [Seminar announcement](https://cassyni.com/events/BDapvk34FyguGAwBwRbgWZ)
@@ -22,6 +24,7 @@ Invited Seminars and Guest Lectures
 1.  2024/10 &nbsp; Swansea University, Zienkiewicz Institute for Modelling, Data and AI (Invited by Dr. Mokarram Hossain) – [Seminar announcement](https://cvalumni.swansea.ac.uk/science-and-engineering/research/zienkiewicz-institute-for-modelling-data-ai/events/)
 1.	2024/07 &nbsp; EML Webinar (Young Researchers Forum; discussion leader: Prof. Dominic Vella) – [Seminar announcement](https://www.imechanica.org/node/27292) · [Recording](https://www.youtube.com/watch?v=aZe6Ly7fpWw)
 1. 2024/05 &nbsp; Birmingham International Scholars Forum, University of Birmingham
+1. 2024/05 &nbsp; Shandong University (Guest lecture; invited by Prof. Shengyou Yang)
 1. 2024/04 &nbsp; University of Michigan, Department of Robotics (Guest lecture; invited by Prof. Xiaonan Huang)
 1.	2024/03 &nbsp; King’s College London, Department of Engineering (Invited by Dr. Juan Li)
 1.  2023/12 &nbsp; National University of Singapore, Department of Mechanical Engineering (Invited by Prof. Wei Zhai)
@@ -30,10 +33,11 @@ Invited Seminars and Guest Lectures
 1.  2023/04 &nbsp; Beijing University of Technology, School of Mechanical & Electronic Engineering (Invited by Prof. Junjie Liu)
 1.  2023/04 &nbsp; Peking University, College of Engineering (Invited by Prof. Zhaohe Dai)
 1.  2023/03 &nbsp; iCANX Youth Talks (Virtual; invited by Prof. Zhen Yin) – [Event link](https://ueurmavzb.vzan.com/live/page/1639098883?shauid=undefined&vprid=0&v=1680491243329)
+1. 2023/03 &nbsp; University of California, Los Angeles, Department of Mechanical and Aerospace Engineering (Invited by Prof. Lihua Jin)
 1.  2022/09 &nbsp; University of Amsterdam, Institute of Physics (Invited by Prof. Corentin Coulais)
 1.  2022/09 &nbsp; Max Planck Institute for Intelligent Systems, Physical Intelligence Department (Invited by Prof. Metin Sitti)
 1.	2021/03 &nbsp; EASF_Young Webinar (Virtual) (Invited by Prof. Xuan Zhang)
-1.	2020/04 &nbsp; Beijing University of Technology, School of Mechanical & Electronic Engineering (Invited by Prof. Jiajia Mao)
+1.	2020/04 &nbsp; Beijing University of Technology, School of Mechanical & Electronic Engineering (Guest lecture; invited by Prof. Jiajia Mao)
 1.	2019/11 &nbsp; Technische Universität Berlin, Institute of Materials Science and Technology (Invited by Dr. Dorian A. H. Hanaor)
 1.	2018/04 &nbsp; Shandong University, Department of Engineering Mechanics (Invited by Prof. Binglei Wang)
 1.	2017/09 &nbsp; The University of Sydney, School of Civil Engineering (Invited by Prof. Yixiang Gan)

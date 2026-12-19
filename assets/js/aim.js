@@ -34,10 +34,11 @@ document.querySelectorAll('a[href]').forEach(a=>{
 (() => {
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const motion=reduced?'instant':'smooth';
-  function drag(track){
-    let pointer=null,x=0,y=0,left=0,moved=false;
+  function drag(track,allowLinks=false){
+    let pointer=null,x=0,y=0,left=0,moved=false,suppressClick=false;
     track.addEventListener('pointerdown',e=>{
-      if(e.pointerType!=='mouse'||e.button!==0||e.target.closest('a,button'))return;
+      if(e.pointerType!=='mouse'||e.button!==0||e.target.closest(allowLinks?'button':'a,button'))return;
+      suppressClick=false;
       pointer=e.pointerId;x=e.clientX;y=e.clientY;left=track.scrollLeft;moved=false;
     });
     track.addEventListener('pointermove',e=>{
@@ -45,9 +46,10 @@ document.querySelectorAll('a[href]').forEach(a=>{
       if(!moved && Math.abs(e.clientX-x)>7 && Math.abs(e.clientX-x)>Math.abs(e.clientY-y)){moved=true;track.classList.add('dragging');track.setPointerCapture(pointer);}
       if(moved){e.preventDefault();track.scrollLeft=left+x-e.clientX;}
     });
-    function end(e){if(pointer!==e.pointerId)return;pointer=null;if(moved){track.classList.remove('dragging');const kids=[...track.children];const nearest=kids.reduce((a,b)=>Math.abs(a.offsetLeft-kids[0].offsetLeft-track.scrollLeft)<Math.abs(b.offsetLeft-kids[0].offsetLeft-track.scrollLeft)?a:b);track.scrollTo({left:nearest.offsetLeft-kids[0].offsetLeft,behavior:motion});}moved=false;}
+    function end(e){if(pointer!==e.pointerId)return;pointer=null;if(moved){suppressClick=true;track.classList.remove('dragging');const kids=[...track.children];const nearest=kids.reduce((a,b)=>Math.abs(a.offsetLeft-kids[0].offsetLeft-track.scrollLeft)<Math.abs(b.offsetLeft-kids[0].offsetLeft-track.scrollLeft)?a:b);track.scrollTo({left:nearest.offsetLeft-kids[0].offsetLeft,behavior:motion});}moved=false;}
     track.addEventListener('pointerup',end);track.addEventListener('pointercancel',end);track.addEventListener('pointerleave',e=>{if(!moved)pointer=null});
     track.addEventListener('dragstart',e=>e.preventDefault());
+    if(allowLinks)track.addEventListener('click',e=>{if(suppressClick){e.preventDefault();e.stopPropagation();suppressClick=false;}},true);
   }
   const gallery=document.querySelector('.exhibition');
   if(gallery){
@@ -74,17 +76,17 @@ document.querySelectorAll('a[href]').forEach(a=>{
     track.addEventListener('keydown',e=>{if(e.target!==track)return;if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();show(e.key==='Home'?0:e.key==='End'?slides.length-1:active+(e.key==='ArrowRight'?1:-1));}});
     drag(track);gallery.querySelector('.research-carousel-controls').hidden=false;update();
   });
-  const covers=document.querySelector('.cover-carousel');
-  if(covers){
+  document.querySelectorAll('.cover-carousel').forEach(covers=>{
     const track=covers.querySelector('.cover-shelf'),prev=covers.querySelector('.cover-prev'),next=covers.querySelector('.cover-next');
-    const step=()=>track.children[1].offsetLeft-track.children[0].offsetLeft;
+    const step=()=>track.children.length>1?track.children[1].offsetLeft-track.children[0].offsetLeft:track.clientWidth;
     function update(){if(!track.clientWidth)return;prev.disabled=track.scrollLeft<=2;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-3;}
     prev.addEventListener('click',()=>track.scrollBy({left:-step(),behavior:motion}));
     next.addEventListener('click',()=>track.scrollBy({left:step(),behavior:motion}));
     track.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
     track.addEventListener('keydown',e=>{if(e.target!==track)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();track.scrollBy({left:(e.key==='ArrowRight'?1:-1)*step(),behavior:motion});}});
-    drag(track);covers.querySelector('.cover-navigation').hidden=false;update();
-  }
+    drag(track,true);covers.querySelector('.cover-navigation').hidden=false;
+    if(typeof ResizeObserver!=='undefined')new ResizeObserver(update).observe(track);update();
+  });
 })();
 
 (() => {function openCover(){if(location.hash.endsWith('cover-gallery')){const d=document.getElementById('cover-gallery');if(d)d.open=true;}}window.addEventListener('hashchange',openCover);openCover();})();
