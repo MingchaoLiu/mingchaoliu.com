@@ -202,3 +202,13 @@ body.aim-site{font-size:16px;line-height:1.65}
 .jump-home,.jump-research{grid-template-rows:1fr 1fr}
 .editorial-research .deploy-thumbnail img{width:180%;left:-80%;top:-63%}
 @media(max-width:720px){.editorial-research .deploy-thumbnail img{width:180%;left:-80%;top:-30%}}
+
+/* Scientific visuals remain uncropped: matched frame height, contained content. */
+.hero-gallery .gallery-media .paper-visual,.research-slide-media{background:#fff}
+.editorial-research .research-image:not(.deploy-thumbnail){background:#fff}
+.hero-gallery .gallery-media .paper-visual,.research-slide-media>img,.editorial-research .research-image:not(.deploy-thumbnail)>img{object-fit:contain;object-position:center}
+/* Controls sit outside the artwork, so no arrows obscure scientific annotations. */
+.hero-gallery .gallery-container{padding-bottom:38px}
+.hero-gallery .gallery-arrow{top:auto;bottom:4px;transform:none;width:34px;height:30px;font-size:27px}
+.hero-gallery .gallery-prev{left:auto;right:43px}
+.hero-gallery .gallery-next{right:0}
