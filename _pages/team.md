@@ -10,6 +10,7 @@ author_profile: false
 <li>Prof. <a href="https://people.maths.ox.ac.uk/vella/index.html">Dominic Vella</a>, University of Oxford, UK</li>
 <li>Prof. <a href="https://drgan.net/">Yixiang Gan</a>, The University of Sydney, Australia</li>
 <li>Prof. <a href="https://kjhsia.labid.cn/">K. Jimmy Hsia</a>, Eastern Institute of Technology, Ningbo, China</li>
+<li>Prof. <a href="https://www.mechanox.tsinghua.edu.cn/2025/0304/c950a6926/page.htm">Huajian Gao</a>, Tsinghua University, China</li>
 <li>Prof. <a href="https://www.yifanwangntu.com/">Yifan Wang</a>, Nanyang Technological University, Singapore</li>
 <li>Prof. <a href="https://sites.utexas.edu/utmaslab/">Yunlan Zhang</a>, The University of Texas at Austin, USA</li>
 <li>Prof. <a href="https://zhaohedai.github.io/">Zhaohe Dai</a>, Peking University, China</li>
