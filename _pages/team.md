@@ -12,5 +12,6 @@ author_profile: false
 <li>Prof. <a href="https://kjhsia.labid.cn/">K. Jimmy Hsia</a>, Eastern Institute of Technology, Ningbo, China</li>
 <li>Prof. <a href="https://www.yifanwangntu.com/">Yifan Wang</a>, Nanyang Technological University, Singapore</li>
 <li>Prof. <a href="https://sites.utexas.edu/utmaslab/">Yunlan Zhang</a>, The University of Texas at Austin, USA</li>
+<li>Prof. <a href="https://zhaohedai.github.io/">Zhaohe Dai</a>, Peking University, China</li>
 <li>Dr. <a href="https://weicheng-huang-mechanics.github.io/website/">Weicheng Huang</a>, Newcastle University, UK</li></ul><p class="section-end"><a class="button primary" href="/contact/">Join or collaborate with AIM Lab</a></p>
 </div>
