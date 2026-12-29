@@ -10,7 +10,6 @@ author_profile: false
 
 * 2026/12: Mingchao Liu visited Arizona State University (ASU) on 27 December.
 * 2026/12: Our paper, 'The general magic angle', has been published online in [*Extreme Mechanics Letters*](https://doi.org/10.1016/j.eml.2026.102560).
-* 2026/12: Our new preprint, 'Rate-Enabled Access to Restabilized States through Sequential Bifurcations', is available on [arXiv](https://arxiv.org/abs/2612.38384).
 * 2026/12: AIM Lab secured a [UK Metamaterials Network](https://metamaterials.network/) Small Grant for its research.
 * 2026/12: Our paper, 'Humidity-driven shape morphing enhances fog harvesting in porous cactus spines', has been published in [*New Phytologist*](https://doi.org/10.1111/nph.71648).
 * 2026/12: Mingchao Liu gave an invited [colloquium at Harvard SEAS](https://events.seas.harvard.edu/event/mingchao-liu-the-mechanics-of-shape-morphing-from-natures-folds-to-engineered-forms), on the mechanics of shape-morphing, invited by Prof. Katia Bertoldi.
